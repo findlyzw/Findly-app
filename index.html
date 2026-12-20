@@ -308,7 +308,7 @@ body[data-d="5"] #toast{bottom:calc(130px + env(safe-area-inset-bottom))}
 <dialog id="ldlg"><div class="rtop"><b>Where are you looking?</b><button type="button" class="x" id="lx" aria-label="Close">×</button></div><div class="rscroll"><div class="f"><span>City</span><select id="city" aria-label="City"><option>Bulawayo</option><option>Harare</option></select></div><div class="f"><span>Area</span><select id="area" aria-label="Your area"></select></div></div><div class="rbar"><button type="button" class="rgo" id="ld">Done</button></div></dialog>
 <div id="toast"></div>
 <script>
-const API=""; /* paste your Apps Script web app URL here */
+const API="https://script.google.com/macros/s/AKfycby3ryNYQ3ZrCvqTPVvQf1_fJXyuBVCycuC4ijNXDWkdqMvGxitcUYvDvIzEMijaEYZVrw/exec"; /* paste your Apps Script web app URL here */
 const DI=["School bags","Shoes","Handbags","Clothes","School uniforms","Phone accessories","Electronics","Kitchenware","Blankets","Toys","Cosmetics","Hardware"];
 const DA=["Town (CBD)","Hillside","Luveve","Nketa","Pumula","Entumbane","Magwegwe","Cowdray Park","Famona","Suburbs","Mahatshula","Lobengula","Makokoba","Queens Park","Other"];const TOWN="Town (CBD)";let ITEMS=DI,AREAS=DA;
 const CATOK=["wa.me","whatsapp.com","facebook.com","fb.com","fb.me","instagram.com"],okCat=u=>{const m=/^https:\/\/([a-z0-9.-]+)(\/\S{0,200})?$/i.exec(u),h=m?m[1].toLowerCase():"";return !!m&&CATOK.some(x=>h==x||h.endsWith("."+x))};
