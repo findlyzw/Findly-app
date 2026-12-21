@@ -327,20 +327,21 @@ body[data-d="5"] #toast{bottom:calc(130px + env(safe-area-inset-bottom))}
 <dialog id="pdlg"><div class="rtop"><b>Privacy and terms</b><button type="button" class="x" id="px" aria-label="Close">×</button></div><div class="rscroll legal">
 <p class="rsub">Findly is a free pilot for finding shops in Bulawayo. This is a plain-language summary. Last updated December 2026.</p>
 <h3>What shops give us</h3><p>When a shop lists on Findly we keep its name, WhatsApp number, address or area, items, opening hours, and an optional map pin and catalog link. <b>The WhatsApp number is shown publicly</b> so customers can contact the shop. We may message that number to confirm the listing before it goes live.</p>
-<h3>What we log about visitors</h3><p>If you tap OK on the privacy notice, we count searches, the city and area you chose, which shops you open, and taps on Call, WhatsApp, Map and Catalog. This is linked to a random code stored on your phone, not to your name or phone number. We delete these logs after 90 days.</p>
+<h3>What we log about visitors</h3><p>Always: we count visits, searches (the words, city and area) and taps on Install. These use a random code that changes every day, so we cannot follow you from one day to the next. If you tap OK on the privacy notice, we also count which shops you open and taps on Call, WhatsApp, Map and Catalog, linked to a random code stored on your phone, not to your name or phone number. We delete these logs after 90 days.</p>
 <h3>What stays on your phone</h3><p>A saved copy of the shop list, your area and your choices on this page.</p>
 <h3>Where data is kept</h3><p>Listings and logs are stored in Google Sheets and Google Apps Script, so they sit on Google’s servers, which can be outside Zimbabwe.</p>
 <h3>Your choices</h3>
-<label class="cons"><input type="checkbox" id="anq"><span>Allow anonymous usage counts</span></label>
+<label class="cons"><input type="checkbox" id="anq"><span>Also count which shops I open (random code on my phone)</span></label>
 <div class="f"><span>Remove my listing</span><input id="rmn" type="tel" inputmode="tel" placeholder="The WhatsApp number on the listing" aria-label="WhatsApp number to remove"></div>
 <button type="button" class="btn" id="rmb">Remove my listing</button><div class="hint" id="rmm"></div>
 <h3>Using Findly</h3><ul><li>Listings come from shops and from our team. We don’t check prices, quality or stock. Check before you buy, and never pay in advance to someone you don’t know.</li><li>“Listed by shop” means the shop added itself. “Visited by Findly” means someone from our team visited. “Credentials checked” means we checked documents shown to us. No label means we haven’t checked.</li><li>Only list your own shop, or a number you have permission to list. We may hide or remove any listing.</li><li>Don’t post anything false, illegal or offensive.</li><li>Findly is not a party to any deal between a buyer and a shop and is not responsible for it.</li></ul>
 <h3>Credits</h3><p>Some icons are adapted from Lucide (ISC licence) and Feather (MIT licence).</p><p id="pct"></p></div></dialog>
-<div id="cn" role="dialog" aria-label="Privacy notice"><p><b>Your privacy.</b> To improve Findly we count searches and taps, without your name or number. <a href="#" data-act="priv">Details</a></p><div class="cnb"><button type="button" id="cy">OK</button><button type="button" id="cno" class="alt">No thanks</button></div></div>
+<div id="cn" role="dialog" aria-label="Privacy notice"><p><b>Your privacy.</b> Findly counts visits and searches without your name or number. Tap OK to also let us see which shops people open. <a href="#" data-act="priv">Details</a></p><div class="cnb"><button type="button" id="cy">OK</button><button type="button" id="cno" class="alt">Basic counts only</button></div></div>
 <div id="toast"></div>
+<script src="config.js"></script>
 <script>
-const API="https://script.google.com/macros/s/AKfycby3ryNYQ3ZrCvqTPVvQf1_fJXyuBVCycuC4ijNXDWkdqMvGxitcUYvDvIzEMijaEYZVrw/exec"; /* paste your Apps Script web app URL here */
-const CONTACT=""; /* an email or WhatsApp number people can use for privacy questions. Shown in Privacy and terms. */
+const API=/^https:\/\/script\.google\.com\//.test(window.FINDLY_API||"")?window.FINDLY_API:""; /* your link lives in config.js, so updating this file never erases it */
+const CONTACT=String(window.FINDLY_CONTACT||"").slice(0,80); /* set in config.js */
 const DI=["School bags","Shoes","Handbags","Clothes","School uniforms","Phone accessories","Electronics","Kitchenware","Blankets","Toys","Cosmetics","Hardware"];
 const DA=["Town (CBD)","Hillside","Luveve","Nketa","Pumula","Entumbane","Magwegwe","Cowdray Park","Famona","Suburbs","Mahatshula","Lobengula","Makokoba","Queens Park","Other"];const TOWN="Town (CBD)";let ITEMS=DI,AREAS=DA;
 const CATOK=["wa.me","whatsapp.com","facebook.com","fb.com","fb.me","instagram.com"],okCat=u=>{const m=/^https:\/\/([a-z0-9.-]+)(\/\S{0,200})?$/i.exec(u),h=m?m[1].toLowerCase():"";return !!m&&CATOK.some(x=>h==x||h.endsWith("."+x))};
@@ -353,7 +354,9 @@ let shops=L.g("shops",[]),Q=L.g("q",[]),demo=false,lastQ="",pickR=new Set(),WORD
 const LINK=/https?:|www\.|\.(com|net|org|co|zw|io)\b/i;
 function toast(t,ms=2500){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",ms)}
 function send(o){if(!API)return true;try{return navigator.sendBeacon(API,JSON.stringify(o))}catch(e){return false}}
-function track(type,o={}){if(L.g("an",null)!==1)return;Q.push({t:Date.now(),type,vid,city:$("#city").value,area:$("#area").value,...o});L.s("q",Q);flush()}
+const BASIC=["visit","search","install","install_accepted"];
+function dvid(){const d=new Date().toISOString().slice(0,10);let x=L.g("dv",null);if(!x||x.d!=d){x={d,id:"a"+Math.random().toString(36).slice(2,9)};L.s("dv",x)}return x.id}
+function track(type,o={}){const ok=L.g("an",null)===1;if(!ok&&!BASIC.includes(type))return;if(!ok){o={...o};delete o.shop;delete o.s}Q.push({t:Date.now(),type,vid:ok?vid:dvid(),city:$("#city").value,area:$("#area").value,...o});L.s("q",Q);flush()}
 function flush(){clearTimeout(flush.t);flush.t=setTimeout(()=>{if(!Q.length)return;if(send({a:"ev",e:Q})){Q=[];L.s("q",Q)}},2500)}
 addEventListener("visibilitychange",()=>{if(document.hidden&&Q.length&&send({a:"ev",e:Q})){Q=[];L.s("q",Q)}});
 const SAMPLE=[{id:"d1",name:"Sample Shop A",city:"Bulawayo",street:"Demo St and 1st Ave",items:"School bags, Shoes",whatsapp:"263771000001",catalog:"https://wa.me/c/263771000001",hours:"Mon–Sat 8am–5pm",tag:"shop",area:"Town (CBD)",checked:""},{id:"d2",name:"Sample Shop B",city:"Bulawayo",area:"Hillside",street:"Demo Rd, near the market",items:"Handbags, Clothes, School bags",whatsapp:"263771000002",hours:"Mon–Sat 9am–5pm",tag:"team",checked:""}];
@@ -593,7 +596,7 @@ new MutationObserver(()=>{if(document.body.classList.contains("res"))scrollTo({t
 const pd=$("#pdlg"),cn=$("#cn"),AN=()=>L.g("an",null);
 if(CONTACT)$("#pct").textContent="Questions or requests: "+CONTACT;
 function openPriv(){$("#anq").checked=AN()===1;$("#rmm").textContent="";pd.showModal()}
-function anSet(v){L.s("an",v);cn.classList.remove("on");if(!v){Q=[];L.s("q",[])}if(canInstall()&&!ss.g("instSeen"))setTimeout(instShow,800)}
+function anSet(v){L.s("an",v);cn.classList.remove("on");if(!v){Q=Q.filter(e=>BASIC.includes(e.type)).map(e=>({...e,vid:dvid(),shop:undefined,s:undefined}));L.s("q",Q)}if(canInstall()&&!ss.g("instSeen"))setTimeout(instShow,800)}
 document.addEventListener("click",e=>{const a=e.target.closest('[data-act="priv"]');if(a){e.preventDefault();cn.classList.remove("on");openPriv()}});
 $("#px").onclick=()=>pd.close();pd.addEventListener("click",e=>{if(e.target===pd)pd.close()});
 pd.addEventListener("close",()=>{if(AN()===null)cn.classList.add("on")});
@@ -602,4 +605,6 @@ $("#rmb").onclick=()=>{const n=phone($("#rmn").value),m=$("#rmm");if(n.length<10
  const k=L.g("rm",0);if(k>=3){m.style.color="var(--err)";return m.textContent="Too many requests. Please try again later."}L.s("rm",k+1);
  send({a:"erase",wa:n,vid});shops=shops.filter(x=>phone(x.whatsapp)!=n);L.s("shops",shops);bento();if(lastQ)search(lastQ);$("#rmn").value="";m.style.color="var(--mut)";m.textContent="Done. The listing is hidden now. We may message you on WhatsApp to confirm."};
 if(AN()===null)setTimeout(()=>{if(!pd.open)cn.classList.add("on")},1200);
+
+if(!ss.g("vis")){ss.s("vis");track("visit")}
 </script></body></html>
