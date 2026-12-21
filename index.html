@@ -381,7 +381,7 @@ function phone(n){n=String(n).replace(/\D/g,"");return n.startsWith("0")?"263"+n
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
 function when(c){if(!c)return"Not checked yet";const d=new Date(c);return isNaN(d)?"Not checked yet":"Checked "+d.toLocaleDateString("en-GB",{day:"numeric",month:"short"})}
 const ic=d=>`<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const SERVICES=false; // Shops only for now. Set to true to bring back Services (barbers, hairdressers, tailors...)
+const SERVICES=true; // Shops only for now. Set to true to bring back Services (barbers, hairdressers, tailors...)
 const PATH={
 search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
 arrowR:'<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
