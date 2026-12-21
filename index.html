@@ -128,43 +128,43 @@ body[data-d="5"]{--accent:#007aff;--navy:#007aff;--ink:#1c1c1e;--bg:#f2f2f7;--ti
 body[data-d="5"] .cta span{color:#ffffffe6}[data-d="5"] .cta button{background:#fff;color:#007aff}
 
 /* ---- registration cards ---- */
-#dlg,#sdlg,#tdlg,#ldlg,#pdlg{--a:var(--accent,#123478);padding:0;border:0;width:min(100vw,460px);max-width:100vw;height:min(92vh,760px);max-height:92vh;overflow:hidden;background:var(--bg,#f5f7fb);flex-direction:column}
-#dlg[open],#sdlg[open],#tdlg[open],#ldlg[open],#pdlg[open]{display:flex}
-@media(max-width:520px){#dlg,#sdlg,#tdlg,#ldlg,#pdlg{width:100vw;height:94vh;max-height:94vh;margin:auto 0 0;border-radius:22px 22px 0 0}}
-#dlg .rtop,#sdlg .rtop,#tdlg .rtop,#ldlg .rtop,#pdlg .rtop{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 8px}#dlg .rtop b,#sdlg .rtop b,#tdlg .rtop b,#ldlg .rtop b,#pdlg .rtop b{font-size:18px}
-#dlg .x,#sdlg .x,#tdlg .x,#ldlg .x,#pdlg .x{width:32px;height:32px;padding:0;border-radius:50%;background:var(--tint);color:var(--mut);font-size:20px;line-height:32px;text-align:center}
-#dlg .rscroll,#sdlg .rscroll,#tdlg .rscroll,#ldlg .rscroll,#pdlg .rscroll{flex:1;min-height:0;overflow-y:auto;padding:2px 16px 16px;-webkit-overflow-scrolling:touch}
-#dlg .rsub,#sdlg .rsub,#tdlg .rsub,#ldlg .rsub,#pdlg .rsub{color:var(--mut);font-size:14px;margin:2px 2px 4px}
-#dlg .ac,#sdlg .ac,#tdlg .ac,#ldlg .ac,#pdlg .ac{background:var(--surf,#fff);border-radius:18px;margin-top:12px;overflow:hidden;box-shadow:var(--sh,0 1px 3px #0e255512)}
-#dlg .ah,#sdlg .ah,#tdlg .ah,#ldlg .ah,#pdlg .ah{display:flex;align-items:center;gap:12px;width:100%;padding:14px 16px;text-align:left;background:none;color:var(--ink);border-radius:0}
-#dlg .num,#sdlg .num,#tdlg .num,#ldlg .num,#pdlg .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--tint);display:grid;place-items:center;font-size:15px;font-weight:700;color:var(--mut)}
-#dlg .ac.open .num,#sdlg .ac.open .num,#tdlg .ac.open .num,#ldlg .ac.open .num,#pdlg .ac.open .num{background:var(--a);color:#fff}#dlg .ac.ok .num,#sdlg .ac.ok .num,#tdlg .ac.ok .num,#ldlg .ac.ok .num,#pdlg .ac.ok .num{background:#34c759;color:#fff}
-#dlg .ah b,#sdlg .ah b,#tdlg .ah b,#ldlg .ah b,#pdlg .ah b{display:block;font-size:17px}#dlg .ah em,#sdlg .ah em,#tdlg .ah em,#ldlg .ah em,#pdlg .ah em{font-style:normal;font-weight:400;font-size:14px;color:var(--mut)}
-#dlg .ah small,#sdlg .ah small,#tdlg .ah small,#ldlg .ah small,#pdlg .ah small{display:block;color:var(--mut);font-size:14px;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:min(240px,62vw)}
-#dlg .chev,#sdlg .chev,#tdlg .chev,#ldlg .chev,#pdlg .chev{margin-left:auto;color:#c4c4c7;font-size:22px;transition:transform .2s}#dlg .ac.open .chev,#sdlg .ac.open .chev,#tdlg .ac.open .chev,#ldlg .ac.open .chev,#pdlg .ac.open .chev{transform:rotate(90deg)}
-#dlg .ab,#sdlg .ab,#tdlg .ab,#ldlg .ab,#pdlg .ab{display:none;padding:2px 16px 16px}#dlg .ac.open .ab,#sdlg .ac.open .ab,#tdlg .ac.open .ab,#ldlg .ac.open .ab,#pdlg .ac.open .ab{display:block}
-#dlg .f,#sdlg .f,#tdlg .f,#ldlg .f,#pdlg .f{margin-top:12px}#dlg .f>span,#sdlg .f>span,#tdlg .f>span,#ldlg .f>span,#pdlg .f>span,#dlg .lab,#sdlg .lab,#tdlg .lab,#ldlg .lab,#pdlg .lab{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:0 0 6px 2px}#dlg .lab,#sdlg .lab,#tdlg .lab,#ldlg .lab,#pdlg .lab{margin:16px 0 7px}
-#dlg .f input,#sdlg .f input,#tdlg .f input,#ldlg .f input,#pdlg .f input,#dlg .f select,#sdlg .f select,#tdlg .f select,#ldlg .f select,#pdlg .f select,#dlg .in,#sdlg .in,#tdlg .in,#ldlg .in,#pdlg .in{width:100%;background:var(--bg,#f5f7fb);border:1.5px solid transparent;border-radius:13px;padding:13px 14px;font-size:17px;outline:0}
-#dlg .f input:focus,#sdlg .f input:focus,#tdlg .f input:focus,#ldlg .f input:focus,#pdlg .f input:focus,#dlg .f select:focus,#sdlg .f select:focus,#tdlg .f select:focus,#ldlg .f select:focus,#pdlg .f select:focus,#dlg .in:focus,#sdlg .in:focus,#tdlg .in:focus,#ldlg .in:focus,#pdlg .in:focus{border-color:var(--a);background:#fff;box-shadow:0 0 0 4px #007aff22}
-#dlg .g2,#sdlg .g2,#tdlg .g2,#ldlg .g2,#pdlg .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#dlg .chip,#sdlg .chip,#tdlg .chip,#ldlg .chip,#pdlg .chip{padding:8px 14px;font-size:15px;font-weight:500;background:var(--bg,#f5f7fb)}#dlg .chip.on,#sdlg .chip.on,#tdlg .chip.on,#ldlg .chip.on,#pdlg .chip.on{background:var(--a);color:#fff}#dlg .chip.on::before,#sdlg .chip.on::before,#tdlg .chip.on::before,#ldlg .chip.on::before,#pdlg .chip.on::before{content:"✓ ";font-weight:700}
-#dlg .btn,#sdlg .btn,#tdlg .btn,#ldlg .btn,#pdlg .btn{width:100%;height:46px;margin-top:16px;padding:0;border-radius:14px;background:var(--a);color:#fff;font-size:16px}
-#dlg .hint,#sdlg .hint,#tdlg .hint,#ldlg .hint,#pdlg .hint{font-size:13px;color:var(--mut);margin:6px 2px 0}
-#dlg .err,#sdlg .err,#tdlg .err,#ldlg .err,#pdlg .err{color:var(--err);font-size:14px;font-weight:500;min-height:20px;margin-top:8px}
-#dlg .pin,#sdlg .pin,#tdlg .pin,#ldlg .pin,#pdlg .pin{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--bg,#f5f7fb);color:var(--ink);border-radius:14px;padding:12px 14px;margin-top:12px}
-#dlg .pin svg,#sdlg .pin svg,#tdlg .pin svg,#ldlg .pin svg,#pdlg .pin svg{flex:none;width:30px;height:30px;padding:6px;border-radius:9px;background:var(--a);stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#dlg .pin b,#sdlg .pin b,#tdlg .pin b,#ldlg .pin b,#pdlg .pin b{display:block;font-size:16px}#dlg .pin small,#sdlg .pin small,#tdlg .pin small,#ldlg .pin small,#pdlg .pin small{color:var(--mut);font-size:13px;font-weight:400}#dlg .pin.done svg,#sdlg .pin.done svg,#tdlg .pin.done svg,#ldlg .pin.done svg,#pdlg .pin.done svg{background:#34c759}
-#dlg .rbar,#sdlg .rbar,#tdlg .rbar,#ldlg .rbar,#pdlg .rbar{padding:12px 16px calc(14px + env(safe-area-inset-bottom));border-top:.5px solid var(--line);background:var(--surf,#fff)}
-#dlg .rgo,#sdlg .rgo,#tdlg .rgo,#ldlg .rgo,#pdlg .rgo{width:100%;height:52px;padding:0;border-radius:16px;background:var(--a);color:#fff;font-size:17px}
-#dlg .done,#sdlg .done,#tdlg .done,#ldlg .done,#pdlg .done{display:flex;flex-direction:column;align-items:center;text-align:center;padding:40px 14px 10px}
-#dlg .done .ck,#sdlg .done .ck,#tdlg .done .ck,#ldlg .done .ck,#pdlg .done .ck{width:84px;height:84px;border-radius:50%;background:#34c759;display:grid;place-items:center;margin-bottom:18px}
-#dlg .done .ck svg,#sdlg .done .ck svg,#tdlg .done .ck svg,#ldlg .done .ck svg,#pdlg .done .ck svg{width:44px;stroke:#fff;fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
-#dlg .done h2,#sdlg .done h2,#tdlg .done h2,#ldlg .done h2,#pdlg .done h2{font-size:26px;margin:0 0 6px}#dlg .done p,#sdlg .done p,#tdlg .done p,#ldlg .done p,#pdlg .done p{color:var(--mut);margin:0 0 8px;max-width:290px}
-#sdlg,#tdlg,#ldlg,#pdlg{height:fit-content!important;max-height:80vh!important;margin:auto 0 0}
-#sdlg .rscroll,#tdlg .rscroll,#ldlg .rscroll,#pdlg .rscroll{flex:none;max-height:60vh;padding-bottom:12px}
-#sdlg .chip,#tdlg .chip,#ldlg .chip,#pdlg .chip{background:#fff}#sdlg .chip.on,#tdlg .chip.on,#ldlg .chip.on,#pdlg .chip.on{background:var(--a)}
-#sdlg .f input,#tdlg .f input,#ldlg .f input,#pdlg .f input{background:#fff;border-color:var(--line)}
-@media(min-width:521px){#sdlg,#tdlg,#ldlg,#pdlg{margin:auto}}
+#dlg,#sdlg,#tdlg,#ldlg,#pdlg,#apd{--a:var(--accent,#123478);padding:0;border:0;width:min(100vw,460px);max-width:100vw;height:min(92vh,760px);max-height:92vh;overflow:hidden;background:var(--bg,#f5f7fb);flex-direction:column}
+#dlg[open],#sdlg[open],#tdlg[open],#ldlg[open],#pdlg[open],#apd[open]{display:flex}
+@media(max-width:520px){#dlg,#sdlg,#tdlg,#ldlg,#pdlg,#apd{width:100vw;height:94vh;max-height:94vh;margin:auto 0 0;border-radius:22px 22px 0 0}}
+#dlg .rtop,#sdlg .rtop,#tdlg .rtop,#ldlg .rtop,#pdlg .rtop,#apd .rtop{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 8px}#dlg .rtop b,#sdlg .rtop b,#tdlg .rtop b,#ldlg .rtop b,#pdlg .rtop b,#apd .rtop b{font-size:18px}
+#dlg .x,#sdlg .x,#tdlg .x,#ldlg .x,#pdlg .x,#apd .x{width:32px;height:32px;padding:0;border-radius:50%;background:var(--tint);color:var(--mut);font-size:20px;line-height:32px;text-align:center}
+#dlg .rscroll,#sdlg .rscroll,#tdlg .rscroll,#ldlg .rscroll,#pdlg .rscroll,#apd .rscroll{flex:1;min-height:0;overflow-y:auto;padding:2px 16px 16px;-webkit-overflow-scrolling:touch}
+#dlg .rsub,#sdlg .rsub,#tdlg .rsub,#ldlg .rsub,#pdlg .rsub,#apd .rsub{color:var(--mut);font-size:14px;margin:2px 2px 4px}
+#dlg .ac,#sdlg .ac,#tdlg .ac,#ldlg .ac,#pdlg .ac,#apd .ac{background:var(--surf,#fff);border-radius:18px;margin-top:12px;overflow:hidden;box-shadow:var(--sh,0 1px 3px #0e255512)}
+#dlg .ah,#sdlg .ah,#tdlg .ah,#ldlg .ah,#pdlg .ah,#apd .ah{display:flex;align-items:center;gap:12px;width:100%;padding:14px 16px;text-align:left;background:none;color:var(--ink);border-radius:0}
+#dlg .num,#sdlg .num,#tdlg .num,#ldlg .num,#pdlg .num,#apd .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--tint);display:grid;place-items:center;font-size:15px;font-weight:700;color:var(--mut)}
+#dlg .ac.open .num,#sdlg .ac.open .num,#tdlg .ac.open .num,#ldlg .ac.open .num,#pdlg .ac.open .num,#apd .ac.open .num{background:var(--a);color:#fff}#dlg .ac.ok .num,#sdlg .ac.ok .num,#tdlg .ac.ok .num,#ldlg .ac.ok .num,#pdlg .ac.ok .num,#apd .ac.ok .num{background:#34c759;color:#fff}
+#dlg .ah b,#sdlg .ah b,#tdlg .ah b,#ldlg .ah b,#pdlg .ah b,#apd .ah b{display:block;font-size:17px}#dlg .ah em,#sdlg .ah em,#tdlg .ah em,#ldlg .ah em,#pdlg .ah em,#apd .ah em{font-style:normal;font-weight:400;font-size:14px;color:var(--mut)}
+#dlg .ah small,#sdlg .ah small,#tdlg .ah small,#ldlg .ah small,#pdlg .ah small,#apd .ah small{display:block;color:var(--mut);font-size:14px;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:min(240px,62vw)}
+#dlg .chev,#sdlg .chev,#tdlg .chev,#ldlg .chev,#pdlg .chev,#apd .chev{margin-left:auto;color:#c4c4c7;font-size:22px;transition:transform .2s}#dlg .ac.open .chev,#sdlg .ac.open .chev,#tdlg .ac.open .chev,#ldlg .ac.open .chev,#pdlg .ac.open .chev,#apd .ac.open .chev{transform:rotate(90deg)}
+#dlg .ab,#sdlg .ab,#tdlg .ab,#ldlg .ab,#pdlg .ab,#apd .ab{display:none;padding:2px 16px 16px}#dlg .ac.open .ab,#sdlg .ac.open .ab,#tdlg .ac.open .ab,#ldlg .ac.open .ab,#pdlg .ac.open .ab,#apd .ac.open .ab{display:block}
+#dlg .f,#sdlg .f,#tdlg .f,#ldlg .f,#pdlg .f,#apd .f{margin-top:12px}#dlg .f>span,#sdlg .f>span,#tdlg .f>span,#ldlg .f>span,#pdlg .f>span,#apd .f>span,#dlg .lab,#sdlg .lab,#tdlg .lab,#ldlg .lab,#pdlg .lab,#apd .lab{display:block;font-size:13px;font-weight:600;color:var(--mut);margin:0 0 6px 2px}#dlg .lab,#sdlg .lab,#tdlg .lab,#ldlg .lab,#pdlg .lab,#apd .lab{margin:16px 0 7px}
+#dlg .f input,#sdlg .f input,#tdlg .f input,#ldlg .f input,#pdlg .f input,#apd .f input,#dlg .f select,#sdlg .f select,#tdlg .f select,#ldlg .f select,#pdlg .f select,#apd .f select,#dlg .in,#sdlg .in,#tdlg .in,#ldlg .in,#pdlg .in,#apd .in{width:100%;background:var(--bg,#f5f7fb);border:1.5px solid transparent;border-radius:13px;padding:13px 14px;font-size:17px;outline:0}
+#dlg .f input:focus,#sdlg .f input:focus,#tdlg .f input:focus,#ldlg .f input:focus,#pdlg .f input:focus,#apd .f input:focus,#dlg .f select:focus,#sdlg .f select:focus,#tdlg .f select:focus,#ldlg .f select:focus,#pdlg .f select:focus,#apd .f select:focus,#dlg .in:focus,#sdlg .in:focus,#tdlg .in:focus,#ldlg .in:focus,#pdlg .in:focus,#apd .in:focus{border-color:var(--a);background:#fff;box-shadow:0 0 0 4px #007aff22}
+#dlg .g2,#sdlg .g2,#tdlg .g2,#ldlg .g2,#pdlg .g2,#apd .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#dlg .chip,#sdlg .chip,#tdlg .chip,#ldlg .chip,#pdlg .chip,#apd .chip{padding:8px 14px;font-size:15px;font-weight:500;background:var(--bg,#f5f7fb)}#dlg .chip.on,#sdlg .chip.on,#tdlg .chip.on,#ldlg .chip.on,#pdlg .chip.on,#apd .chip.on{background:var(--a);color:#fff}#dlg .chip.on::before,#sdlg .chip.on::before,#tdlg .chip.on::before,#ldlg .chip.on::before,#pdlg .chip.on::before,#apd .chip.on::before{content:"✓ ";font-weight:700}
+#dlg .btn,#sdlg .btn,#tdlg .btn,#ldlg .btn,#pdlg .btn,#apd .btn{width:100%;height:46px;margin-top:16px;padding:0;border-radius:14px;background:var(--a);color:#fff;font-size:16px}
+#dlg .hint,#sdlg .hint,#tdlg .hint,#ldlg .hint,#pdlg .hint,#apd .hint{font-size:13px;color:var(--mut);margin:6px 2px 0}
+#dlg .err,#sdlg .err,#tdlg .err,#ldlg .err,#pdlg .err,#apd .err{color:var(--err);font-size:14px;font-weight:500;min-height:20px;margin-top:8px}
+#dlg .pin,#sdlg .pin,#tdlg .pin,#ldlg .pin,#pdlg .pin,#apd .pin{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--bg,#f5f7fb);color:var(--ink);border-radius:14px;padding:12px 14px;margin-top:12px}
+#dlg .pin svg,#sdlg .pin svg,#tdlg .pin svg,#ldlg .pin svg,#pdlg .pin svg,#apd .pin svg{flex:none;width:30px;height:30px;padding:6px;border-radius:9px;background:var(--a);stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#dlg .pin b,#sdlg .pin b,#tdlg .pin b,#ldlg .pin b,#pdlg .pin b,#apd .pin b{display:block;font-size:16px}#dlg .pin small,#sdlg .pin small,#tdlg .pin small,#ldlg .pin small,#pdlg .pin small,#apd .pin small{color:var(--mut);font-size:13px;font-weight:400}#dlg .pin.done svg,#sdlg .pin.done svg,#tdlg .pin.done svg,#ldlg .pin.done svg,#pdlg .pin.done svg,#apd .pin.done svg{background:#34c759}
+#dlg .rbar,#sdlg .rbar,#tdlg .rbar,#ldlg .rbar,#pdlg .rbar,#apd .rbar{padding:12px 16px calc(14px + env(safe-area-inset-bottom));border-top:.5px solid var(--line);background:var(--surf,#fff)}
+#dlg .rgo,#sdlg .rgo,#tdlg .rgo,#ldlg .rgo,#pdlg .rgo,#apd .rgo{width:100%;height:52px;padding:0;border-radius:16px;background:var(--a);color:#fff;font-size:17px}
+#dlg .done,#sdlg .done,#tdlg .done,#ldlg .done,#pdlg .done,#apd .done{display:flex;flex-direction:column;align-items:center;text-align:center;padding:40px 14px 10px}
+#dlg .done .ck,#sdlg .done .ck,#tdlg .done .ck,#ldlg .done .ck,#pdlg .done .ck,#apd .done .ck{width:84px;height:84px;border-radius:50%;background:#34c759;display:grid;place-items:center;margin-bottom:18px}
+#dlg .done .ck svg,#sdlg .done .ck svg,#tdlg .done .ck svg,#ldlg .done .ck svg,#pdlg .done .ck svg,#apd .done .ck svg{width:44px;stroke:#fff;fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+#dlg .done h2,#sdlg .done h2,#tdlg .done h2,#ldlg .done h2,#pdlg .done h2,#apd .done h2{font-size:26px;margin:0 0 6px}#dlg .done p,#sdlg .done p,#tdlg .done p,#ldlg .done p,#pdlg .done p,#apd .done p{color:var(--mut);margin:0 0 8px;max-width:290px}
+#sdlg,#tdlg,#ldlg,#pdlg,#apd{height:fit-content!important;max-height:80vh!important;margin:auto 0 0}
+#sdlg .rscroll,#tdlg .rscroll,#ldlg .rscroll,#pdlg .rscroll,#apd .rscroll{flex:none;max-height:60vh;padding-bottom:12px}
+#sdlg .chip,#tdlg .chip,#ldlg .chip,#pdlg .chip,#apd .chip{background:#fff}#sdlg .chip.on,#tdlg .chip.on,#ldlg .chip.on,#pdlg .chip.on,#apd .chip.on{background:var(--a)}
+#sdlg .f input,#tdlg .f input,#ldlg .f input,#pdlg .f input,#apd .f input{background:#fff;border-color:var(--line)}
+@media(min-width:521px){#sdlg,#tdlg,#ldlg,#pdlg,#apd{margin:auto}}
 .sug{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;background:none;color:var(--mut);font-weight:500;font-size:14px;padding:10px;margin:14px 0 0;border-radius:12px}
 .sug span{font-size:18px;line-height:1}
 .empty{background:var(--surf,#fff);border-radius:var(--r,16px);box-shadow:var(--sh,0 1px 3px #0e255512);padding:26px 20px 18px;margin:14px 0;text-align:center}
@@ -288,18 +288,26 @@ body[data-d="5"] #toast{bottom:calc(130px + env(safe-area-inset-bottom))}
 #inst #in{background:#f2f2f7;color:var(--ink)}
 @media(prefers-reduced-motion:reduce){#fnd,#inst{transition:none}}
 
-#pdlg{height:min(92vh,760px)!important;max-height:92vh!important;margin:auto 0 0}
-#pdlg .rscroll{flex:1;max-height:none;padding-bottom:24px}
-@media(min-width:521px){#pdlg{margin:auto}}
+#pdlg,#apd{height:min(92vh,760px)!important;max-height:92vh!important;margin:auto 0 0}
+#pdlg .rscroll,#apd .rscroll{flex:1;max-height:none;padding-bottom:24px}
+@media(min-width:521px){#pdlg,#apd{margin:auto}}
 .legal h3{font-size:15px;margin:18px 2px 4px}.legal p,.legal li{font-size:14px;color:var(--mut);margin:0 2px 6px;line-height:1.5}.legal ul{padding-left:20px;margin:0}.legal b{color:var(--ink)}
 .cons{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:14px;color:var(--ink);line-height:1.4;font-weight:400}
-#dlg .cons input,#pdlg .cons input{flex:none;width:22px;height:22px;margin:1px 0 0;padding:0;border:0;background:none;box-shadow:none;accent-color:var(--a)}
+#dlg .cons input,#pdlg .cons input,#apd .cons input{flex:none;width:22px;height:22px;margin:1px 0 0;padding:0;border:0;background:none;box-shadow:none;accent-color:var(--a)}
 .cons a,.fine a,#cn a{color:var(--accent,#007aff);font-weight:600;text-decoration:none}
 #cn{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));margin:0 auto;max-width:460px;z-index:50;background:#fff;color:var(--ink);border-radius:22px;box-shadow:0 1px 2px #0000000f,0 12px 40px #00000040;padding:14px;transform:translateY(40px);opacity:0;visibility:hidden;transition:transform .3s,opacity .3s,visibility .3s}
 #cn.on{transform:none;opacity:1;visibility:visible}
 #cn p{margin:0 0 10px;font-size:14px;line-height:1.4}.cnb{display:flex;gap:8px}
 .cnb button{flex:1;height:42px;padding:0;border-radius:12px;background:var(--accent,#007aff);color:#fff;font-weight:600;font-size:15px}.cnb .alt{background:var(--tint,#eef1f6);color:var(--ink)}
 @media(prefers-reduced-motion:reduce){#cn{transition:none}}
+
+#dlg .pick,#ldlg .pick{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:var(--bg,#f2f2f7);color:var(--ink);border-radius:13px;padding:13px 14px;font-size:17px;font-weight:500}
+#dlg .pick span,#ldlg .pick span{color:#c4c4c7;font-size:22px;line-height:1}
+#apd #asr{width:100%;background:#fff;border:1.5px solid transparent;border-radius:13px;padding:13px 14px;font-size:17px;outline:0}
+#apd #asr:focus{border-color:var(--a);box-shadow:0 0 0 4px #007aff22}
+#apd #alist{background:#fff;border-radius:14px;overflow:hidden;margin-top:12px}
+#apd .arow{display:flex;align-items:center;width:100%;text-align:left;padding:14px;background:#fff;color:var(--ink);border-radius:0;font-size:17px;font-weight:400;border-bottom:.5px solid var(--line)}
+#apd .arow:last-child{border-bottom:0}#apd .arow.on{color:var(--a);font-weight:600}#apd .arow.on::after{content:"✓";margin-left:auto}
 </style></head>
 <body data-d="5">
 <div id="app">
@@ -323,7 +331,7 @@ body[data-d="5"] #toast{bottom:calc(130px + env(safe-area-inset-bottom))}
 <dialog id="dlg"><div class="rtop"><b>List on Findly</b><button type="button" class="x" id="x" aria-label="Close">×</button></div><div class="rscroll" id="rs"></div><div class="rbar"><button type="button" class="rgo" id="rgo" data-act="go">Add to Findly</button></div><div class="hp" aria-hidden="true"><input id="hpf" tabindex="-1" autocomplete="off"></div></dialog>
 <dialog id="sdlg"><div class="rtop"><b>Make Findly better</b><button type="button" class="x" id="sx" aria-label="Close">×</button></div><div class="rscroll"><p class="rsub">What would help you most? Tap all that apply.</p><div class="chips" id="wopts"></div><div class="f"><input id="wt" maxlength="200" placeholder="Something else (no links)" aria-label="Your suggestion"></div><div class="err" id="wthx" style="color:var(--mut)"></div></div><div class="rbar"><button type="button" class="rgo" id="wb">Done</button></div></dialog>
 <dialog id="tdlg"><div class="rtop"><b id="tq">What is it closest to?</b><button type="button" class="x" id="tx" aria-label="Close">×</button></div><div class="rscroll"><p class="rsub">Pick the closest match so we can improve search.</p><div class="chips" id="tchips"></div></div></dialog>
-<dialog id="ldlg"><div class="rtop"><b>Where are you looking?</b><button type="button" class="x" id="lx" aria-label="Close">×</button></div><div class="rscroll"><div class="f"><span>City</span><select id="city" aria-label="City"><option>Bulawayo</option><option>Harare</option></select></div><div class="f"><span>Area</span><select id="area" aria-label="Your area"></select></div></div><div class="rbar"><button type="button" class="rgo" id="ld">Done</button></div></dialog>
+<dialog id="ldlg"><div class="rtop"><b>Where are you looking?</b><button type="button" class="x" id="lx" aria-label="Close">×</button></div><div class="rscroll"><div class="f"><span>City</span><select id="city" aria-label="City"><option>Bulawayo</option><option>Harare</option></select></div><div class="f"><span>Area</span><button type="button" class="pick" id="apb"><b id="apt">All areas</b><span>›</span></button><select id="area" hidden aria-label="Your area"></select></div></div><div class="rbar"><button type="button" class="rgo" id="ld">Done</button></div></dialog>
 <dialog id="pdlg"><div class="rtop"><b>Privacy and terms</b><button type="button" class="x" id="px" aria-label="Close">×</button></div><div class="rscroll legal">
 <p class="rsub">Findly is a free pilot for finding shops in Bulawayo. This is a plain-language summary. Last updated December 2026.</p>
 <h3>What shops give us</h3><p>When a shop lists on Findly we keep its name, WhatsApp number, address or area, items, opening hours, and an optional map pin and catalog link. <b>The WhatsApp number is shown publicly</b> so customers can contact the shop. We may message that number to confirm the listing before it goes live.</p>
@@ -337,20 +345,23 @@ body[data-d="5"] #toast{bottom:calc(130px + env(safe-area-inset-bottom))}
 <h3>Using Findly</h3><ul><li>Listings come from shops and from our team. We don’t check prices, quality or stock. Check before you buy, and never pay in advance to someone you don’t know.</li><li>“Listed by shop” means the shop added itself. “Visited by Findly” means someone from our team visited. “Credentials checked” means we checked documents shown to us. No label means we haven’t checked.</li><li>Only list your own shop, or a number you have permission to list. We may hide or remove any listing.</li><li>Don’t post anything false, illegal or offensive.</li><li>Findly is not a party to any deal between a buyer and a shop and is not responsible for it.</li></ul>
 <h3>Credits</h3><p>Some icons are adapted from Lucide (ISC licence) and Feather (MIT licence).</p><p id="pct"></p></div></dialog>
 <div id="cn" role="dialog" aria-label="Privacy notice"><p><b>Your privacy.</b> Findly counts visits and searches without your name or number. Tap OK to also let us see which shops people open. <a href="#" data-act="priv">Details</a></p><div class="cnb"><button type="button" id="cy">OK</button><button type="button" id="cno" class="alt">Basic counts only</button></div></div>
+<dialog id="apd"><div class="rtop"><b>Choose an area</b><button type="button" class="x" id="apx" aria-label="Close">×</button></div><div class="rscroll"><input id="asr" type="search" placeholder="Search areas" autocomplete="off" aria-label="Search areas"><div id="alist" role="listbox"></div></div></dialog>
 <div id="toast"></div>
 <script src="config.js"></script>
 <script>
 const API=/^https:\/\/script\.google\.com\//.test(window.FINDLY_API||"")?window.FINDLY_API:""; /* your link lives in config.js, so updating this file never erases it */
 const CONTACT=String(window.FINDLY_CONTACT||"").slice(0,80); /* set in config.js */
 const DI=["School bags","Shoes","Handbags","Clothes","School uniforms","Phone accessories","Electronics","Kitchenware","Blankets","Toys","Cosmetics","Hardware"];
-const DA=["Town (CBD)","Hillside","Luveve","Nketa","Pumula","Entumbane","Magwegwe","Cowdray Park","Famona","Suburbs","Mahatshula","Lobengula","Makokoba","Queens Park","Other"];const TOWN="Town (CBD)";let ITEMS=DI,AREAS=DA;
+const DA=["Town (CBD)","Cowdray Park","Entumbane","Famona","Hillside","Lobengula","Luveve","Magwegwe","Mahatshula","Makokoba","Nketa","Pumula","Queens Park","Suburbs","Other"];const TOWN="Town (CBD)";let ITEMS=DI,AREAS=DA;
+/* Areas are always shown A to Z, with Town (CBD) first and Other last, whatever order they are typed in the Sheet. */
+const sortAreas=a=>{const u=[...new Set(a)];return[...u.filter(x=>x==TOWN),...u.filter(x=>x!=TOWN&&x!="Other").sort((p,q)=>p.localeCompare(q)),...u.filter(x=>x=="Other")]};
 const CATOK=["wa.me","whatsapp.com","facebook.com","fb.com","fb.me","instagram.com"],okCat=u=>{const m=/^https:\/\/([a-z0-9.-]+)(\/\S{0,200})?$/i.exec(u),h=m?m[1].toLowerCase():"";return !!m&&CATOK.some(x=>h==x||h.endsWith("."+x))};
 const WISH=["Show prices","Show photos","Show if it’s in stock","Add more shops"];
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const L={g(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let vid=L.g("vid");if(!vid){vid=Math.random().toString(36).slice(2,10);L.s("vid",vid)}
 const team=new URLSearchParams(location.search).get("team")||"",tkey=new URLSearchParams(location.search).get("k")||"";
-let shops=L.g("shops",[]),Q=L.g("q",[]),demo=false,lastQ="",pickR=new Set(),WORDS=L.g("words",{}),taught=L.g("taught",{});ITEMS=L.g("items",DI);AREAS=L.g("areas",DA);
+let shops=L.g("shops",[]),Q=L.g("q",[]),demo=false,lastQ="",pickR=new Set(),WORDS=L.g("words",{}),taught=L.g("taught",{});ITEMS=L.g("items",DI);AREAS=sortAreas(L.g("areas",DA));
 const LINK=/https?:|www\.|\.(com|net|org|co|zw|io)\b/i;
 function toast(t,ms=2500){const e=$("#toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",ms)}
 function send(o){if(!API)return true;try{return navigator.sendBeacon(API,JSON.stringify(o))}catch(e){return false}}
@@ -360,7 +371,7 @@ function track(type,o={}){const ok=L.g("an",null)===1;if(!ok&&!BASIC.includes(ty
 function flush(){clearTimeout(flush.t);flush.t=setTimeout(()=>{if(!Q.length)return;if(send({a:"ev",e:Q})){Q=[];L.s("q",Q)}},2500)}
 addEventListener("visibilitychange",()=>{if(document.hidden&&Q.length&&send({a:"ev",e:Q})){Q=[];L.s("q",Q)}});
 const SAMPLE=[{id:"d1",name:"Sample Shop A",city:"Bulawayo",street:"Demo St and 1st Ave",items:"School bags, Shoes",whatsapp:"263771000001",catalog:"https://wa.me/c/263771000001",hours:"Mon–Sat 8am–5pm",tag:"shop",area:"Town (CBD)",checked:""},{id:"d2",name:"Sample Shop B",city:"Bulawayo",area:"Hillside",street:"Demo Rd, near the market",items:"Handbags, Clothes, School bags",whatsapp:"263771000002",hours:"Mon–Sat 9am–5pm",tag:"team",checked:""}];
-async function load(){if(API){try{const r=await fetch(API);const d=await r.json();const a=Array.isArray(d)?d:d.s;if(a){shops=a;L.s("shops",shops)}if(d&&d.w){WORDS=d.w;L.s("words",WORDS)}if(d&&d.a&&d.a.length){AREAS=d.a;L.s("areas",AREAS)}if(d&&d.c&&d.c.length){ITEMS=d.c;L.s("items",ITEMS)}renderLists();}catch(e){}}
+async function load(){if(API){try{const r=await fetch(API);const d=await r.json();const a=Array.isArray(d)?d:d.s;if(a){shops=a;L.s("shops",shops)}if(d&&d.w){WORDS=d.w;L.s("words",WORDS)}if(d&&d.a&&d.a.length){AREAS=sortAreas(d.a);L.s("areas",AREAS)}if(d&&d.c&&d.c.length){ITEMS=d.c;L.s("items",ITEMS)}renderLists();}catch(e){}}
  if(!shops.length&&!API){shops=SAMPLE;demo=true;$("#demo").textContent=" Demo mode: sample shops only.";$("#pn").hidden=false}}
 const areaOk=(s,ar)=>!ar||(s.kind=="service"?(!s.areas||String(s.areas).split(", ").some(x=>x==ar||x=="All areas")):(!s.area||s.area==ar||s.area==TOWN));
 function stem(w){return w.length>3&&w.endsWith("s")?w.slice(0,-1):w}
@@ -531,12 +542,12 @@ const aserveH=()=>["All areas",...AREAS.filter(a=>a!="Other")].map(a=>`<button t
 const kindH=()=>!SERVICES?"":`<div class="chips" style="margin:6px 0 2px">${[["shop","I have a shop"],["service","I offer a service"]].map(([k,t])=>`<button type="button" class="chip${S.kind==k?" on":""}" data-kind="${k}">${t}</button>`).join("")}</div>`;
 const SHOPSECS=[
  {t:"Your shop",sum:()=>S.name.trim()?`${S.name.trim()}, ${itemsAll().length} item${itemsAll().length==1?"":"s"}`:"Name and what you sell",b:()=>`<div class="f"><span>Shop name</span><input data-k="name" maxlength="60" placeholder="e.g. Thandi’s School Wear" autocomplete="organization"></div><div class="lab">What do you sell?</div><div class="chips">${chipsH()}</div><div class="f"><input data-k="other" maxlength="80" placeholder="Anything else? Candles, mats…" aria-label="Other items, separated by commas"></div>`},
- {t:"Location",sum:()=>S.street.trim()?`${S.street.trim()}, ${S.area}`:"City, area and street",b:()=>`<div class="g2"><div class="f"><span>City</span><select data-k="city"><option>Bulawayo</option><option>Harare</option></select></div><div class="f"><span>Area</span><select data-k="area">${AREAS.map(a=>`<option>${esc(a)}</option>`).join("")}</select></div></div><div class="f"><span>Street and landmark</span><input data-k="street" maxlength="100" placeholder="8th Ave and Fort St, near OK"></div>${pinH()}`},
+ {t:"Location",sum:()=>S.street.trim()?`${S.street.trim()}, ${S.area}`:"City, area and street",b:()=>`<div class="g2"><div class="f"><span>City</span><select data-k="city"><option>Bulawayo</option><option>Harare</option></select></div><div class="f"><span>Area</span><button type="button" class="pick" data-act="pickarea"><b>${esc(S.area)}</b><span>›</span></button></div></div><div class="f"><span>Street and landmark</span><input data-k="street" maxlength="100" placeholder="8th Ave and Fort St, near OK"></div>${pinH()}`},
  {t:"Contact",sum:()=>S.wa.trim()?`WhatsApp ${S.wa.trim()}${S.hours.trim()?", "+S.hours.trim():""}`:"WhatsApp number and hours",b:()=>`<div class="f"><span>WhatsApp number (public)</span><input data-k="wa" type="tel" inputmode="tel" placeholder="07… or +263…"></div><div class="lab">Opening hours</div><div class="chips" style="margin-bottom:10px">${presetsH()}</div><input class="in" data-k="hours" maxlength="40" placeholder="or type your own" aria-label="Opening hours"><label class="cons"><input type="checkbox" data-c2="1"${S.cons?" checked":""}><span>I own this WhatsApp number, or the owner said I can list it. I agree it is shown publicly on Findly. <a href="#" data-act="priv">Privacy and terms</a></span></label>`},
  {t:"Catalog",opt:1,sum:()=>S.catalog.trim()?"Link added":"Optional: show photos without asking",b:()=>`<div class="f"><span>Catalog link</span><input data-k="catalog" type="url" inputmode="url" maxlength="200" placeholder="Paste your WhatsApp catalog link"><div class="hint">Tip: group items into collections like “Men’s shoes” and “Women’s shoes”. Big shops can skip this.</div></div>`}];
 const SVCSECS=[
  {t:"Your service",sum:()=>S.name.trim()?`${S.name.trim()}, ${itemsAll().length} service${itemsAll().length==1?"":"s"}`:"Name and what you do",b:()=>`<div class="f"><span>Your name or business name</span><input data-k="name" maxlength="60" placeholder="e.g. Sipho the plumber" autocomplete="organization"></div><div class="lab">What do you do?</div><div class="chips">${svcH()}</div><div class="f"><input data-k="other" maxlength="80" placeholder="Anything else? Welding, tiling…" aria-label="Other services, separated by commas"></div><div class="lab">Experience (optional)</div><div class="chips">${expH()}</div>`},
- {t:"Where you work",sum:()=>S.how?`${S.how}${needTravel()&&S.areas.size?", "+[...S.areas].slice(0,2).join(", "):""}`:"At your place, or you travel",b:()=>`<div class="chips">${howH()}</div>${S.how?cityH():""}${S.how&&needPlace()?`<div class="f"><span>Area</span><select data-k="area">${AREAS.map(a=>`<option>${esc(a)}</option>`).join("")}</select></div><div class="f"><span>Street and landmark</span><input data-k="street" maxlength="100" placeholder="8th Ave and Fort St, near OK"></div>${pinH()}`:""}${S.how&&needTravel()?`<div class="lab">Areas you travel to</div><div class="chips">${aserveH()}</div>`:""}`},
+ {t:"Where you work",sum:()=>S.how?`${S.how}${needTravel()&&S.areas.size?", "+[...S.areas].slice(0,2).join(", "):""}`:"At your place, or you travel",b:()=>`<div class="chips">${howH()}</div>${S.how?cityH():""}${S.how&&needPlace()?`<div class="f"><span>Area</span><button type="button" class="pick" data-act="pickarea"><b>${esc(S.area)}</b><span>›</span></button></div><div class="f"><span>Street and landmark</span><input data-k="street" maxlength="100" placeholder="8th Ave and Fort St, near OK"></div>${pinH()}`:""}${S.how&&needTravel()?`<div class="lab">Areas you travel to</div><div class="chips">${aserveH()}</div>`:""}`},
  SHOPSECS[2],
  {t:"Examples of your work",opt:1,sum:()=>S.catalog.trim()?"Link added":"Optional: a link to photos of your work",b:()=>`<div class="f"><span>Link to your photos</span><input data-k="catalog" type="url" inputmode="url" maxlength="200" placeholder="Facebook, Instagram or WhatsApp link"><div class="hint">Customers trust listings with examples of real work.</div></div>`}];
 const SECS=()=>isSv()?SVCSECS:SHOPSECS;
@@ -565,12 +576,13 @@ dlg.addEventListener("click",e=>{if(e.target===dlg)return dlg.close();const t=e.
  else if(d.preset){S.hours=S.hours===d.preset?"":d.preset;rs.querySelectorAll("[data-preset]").forEach(b=>b.classList.toggle("on",b.dataset.preset===S.hours));rs.querySelector('[data-k="hours"]').value=S.hours;clr()}
  else if(d.sec!==undefined){open=open===+d.sec?-1:+d.sec;draw()}
  else if(d.act=="cont"){const m=check();if(m&&m[0]===open)return $("#e"+open).textContent=m[1];open++;draw()}
+ else if(d.act=="pickarea")pickArea(S.area,false,v=>{S.area=v;draw()});
  else if(d.act=="go")submit();
  else if(d.act=="done")dlg.close();
  else if(d.act=="pin"){if(!navigator.geolocation)return;navigator.geolocation.getCurrentPosition(p=>{S.geo=[+p.coords.latitude.toFixed(5),+p.coords.longitude.toFixed(5)];t.outerHTML=pinH();clr()},()=>{t.querySelector("small").textContent="Couldn’t get location. You can skip this."})}});
 $("#reg").onclick=()=>openReg();
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
-function renderLists(){if(!AREAS.includes(TOWN))AREAS=[TOWN,...AREAS];const E=esc,cur=$("#area").value||L.g("area","");
+function renderLists(){AREAS=sortAreas(AREAS.includes(TOWN)?AREAS:[TOWN,...AREAS]);const E=esc,cur=$("#area").value||L.g("area","");
  $("#area").innerHTML=`<option value="">All areas</option>`+AREAS.map(a=>`<option>${E(a)}</option>`).join("");$("#area").value=cur;if($("#area").value!==cur)$("#area").value="";
  bento();locUp()}
 load();renderLists();
@@ -607,4 +619,17 @@ $("#rmb").onclick=()=>{const n=phone($("#rmn").value),m=$("#rmm");if(n.length<10
 if(AN()===null)setTimeout(()=>{if(!pd.open)cn.classList.add("on")},1200);
 
 if(!ss.g("vis")){ss.s("vis");track("visit")}
+
+/* ---- Searchable area picker (works for 100+ areas) ---- */
+const apd=$("#apd");let apCb=null,apCur="",apAll=false;
+function apDraw(){const q=$("#asr").value.trim().toLowerCase(),it=(apAll?[""]:[]).concat(AREAS).filter(a=>a===""?!q:(!q||a.toLowerCase().includes(q)));
+ $("#alist").innerHTML=it.map(a=>`<button type="button" class="arow${a===apCur?" on":""}" data-v="${esc(a)}">${a===""?"All areas":esc(a)}</button>`).join("")||'<p class="hint" style="padding:14px">No area matches. Try another spelling, or pick Other.</p>'}
+function pickArea(cur,all,cb){apCur=cur;apAll=all;apCb=cb;$("#asr").value="";apDraw();apd.showModal()}
+$("#alist").onclick=e=>{const b=e.target.closest("[data-v]");if(!b)return;const v=b.dataset.v;apd.close();if(apCb)apCb(v)};
+$("#asr").oninput=apDraw;$("#apx").onclick=()=>apd.close();apd.addEventListener("click",e=>{if(e.target===apd)apd.close()});
+function syncApt(){$("#apt").textContent=$("#area").value||"All areas"}
+$("#area").addEventListener("change",syncApt);
+$("#apb").onclick=()=>pickArea($("#area").value,true,v=>{$("#area").value=v;$("#area").dispatchEvent(new Event("change"))});
+{const _rl=renderLists;renderLists=function(){_rl();syncApt()}}
+syncApt();
 </script></body></html>
